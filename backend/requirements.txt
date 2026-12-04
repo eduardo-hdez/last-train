@@ -1,0 +1,10 @@
+fastapi
+jupyter
+matplotlib
+mesa==3.5
+networkx
+nbstripout
+numpy
+pandas
+seaborn
+uvicorn
